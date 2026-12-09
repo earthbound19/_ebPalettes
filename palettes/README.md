@@ -362,6 +362,10 @@ Click any image to go to the source image; the text line above the image to go t
 
 [ ![Magenta_Rose_Zinnia_Deadhead.png](Magenta_Rose_Zinnia_Deadhead.png) ](Magenta_Rose_Zinnia_Deadhead.png)
 
+### [`Mondrian_RED-YELLOW-BLUE`](Mondrian_RED-YELLOW-BLUE.hexplt)
+
+[ ![Mondrian_RED-YELLOW-BLUE.png](Mondrian_RED-YELLOW-BLUE.png) ](Mondrian_RED-YELLOW-BLUE.png)
+
 ### [`Mondrian_ROYW-BLA-BLU-DRAB-GRAY`](Mondrian_ROYW-BLA-BLU-DRAB-GRAY.hexplt)
 
 [ ![Mondrian_ROYW-BLA-BLU-DRAB-GRAY.png](Mondrian_ROYW-BLA-BLU-DRAB-GRAY.png) ](Mondrian_ROYW-BLA-BLU-DRAB-GRAY.png)
@@ -385,6 +389,10 @@ Click any image to go to the source image; the text line above the image to go t
 ### [`Old_Glory_More_Vibrant`](Old_Glory_More_Vibrant.hexplt)
 
 [ ![Old_Glory_More_Vibrant.png](Old_Glory_More_Vibrant.png) ](Old_Glory_More_Vibrant.png)
+
+### [`Old_Glory_Slightly_More_Vibrant`](Old_Glory_Slightly_More_Vibrant.hexplt)
+
+[ ![Old_Glory_Slightly_More_Vibrant.png](Old_Glory_Slightly_More_Vibrant.png) ](Old_Glory_Slightly_More_Vibrant.png)
 
 ### [`Oppenheimer`](Oppenheimer.hexplt)
 
